@@ -1,0 +1,24 @@
+.container{
+    height: 50px;
+    width: 900px;
+border: 2px solid seagreen;
+background-color: blueviolet;
+border-radius: 10px;
+
+}
+
+.child{
+    width:80px ;
+    height: 50px;
+    font-size: 24px;
+    display: inline;
+    
+    
+}
+a{
+    text-decoration: none;
+    color: antiquewhite;
+    margin-right: 50px;
+    
+   
+}
